@@ -1,0 +1,6 @@
+{
+  "name": "HumsafarAI",
+  "description": "India trip planner, budget estimator, and interactive route dashboard powered by AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

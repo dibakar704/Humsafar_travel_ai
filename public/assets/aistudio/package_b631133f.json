@@ -1,0 +1,1 @@
+{"name":"humsafarai","version":"2.1.0","private":true,"type":"module","engines":{"node":"22.x"},"scripts":{"build":"node --check public/app.js && node --check src/planner.js && node --check api/plan.js && node --check api/map.js","dev":"node --env-file-if-exists=.env.local dev.mjs","start":"npm run dev","test":"node --test"}}
